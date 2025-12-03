@@ -9,3 +9,12 @@ Le système MoClo se compose de **trois ensembles de vecteurs de clonage** (nive
 <img width="600" height="486" alt="image" src="https://github.com/user-attachments/assets/e9c64ff0-68b2-4e24-a2c6-cff6bc5f4d9a" /> 
 
 *Source: https://www.addgene.org/cloning/moclo/*
+
+# La technique Golden Gate
+
+Le clonage Golden Gate ou assemblage Golden Gate est une méthode de clonage moléculaire qui permet à un chercheur d'assembler simultanément et de manière directionnelle plusieurs fragments d'ADN en un seul morceau à l'aide d'enzymes de restriction de type IIS et de l'ADN ligase T4. Cet assemblage est réalisé in vitro. \
+Les enzymes de type IIS les plus couramment utilisées sont BsaI, BsmBI et BbsI.Ces enzymes coupent l'ADN en dehors de leurs sites de reconnaissance et peuvent donc créer des extrémités non palindromiques. Comme 256 séquences d'extrémités sont possibles, plusieurs fragments d'ADN peuvent être assemblés en utilisant des combinaisons de séquences d'extrémités. En pratique, cela signifie que le clonage Golden Gate ne laisse généralement aucune trace. De plus, comme le produit final ne possède pas de site de reconnaissance d'enzyme de restriction de type IIS, le produit correctement ligaturé ne peut pas être coupé à nouveau par l'enzyme de restriction, ce qui signifie que la réaction est essentiellement irréversible. Cela présente plusieurs avantages, le premier étant qu'il est possible d'effectuer la digestion et la ligature des fragments d'ADN en une seule réaction, contrairement aux méthodes de clonage conventionnelles où ces réactions sont séparées. Le deuxième avantage est une plus grande efficacité, car le produit final ne peut pas être coupé à nouveau par l'enzyme de restriction.\
+
+<img width="500" height="769" alt="image" src="https://github.com/user-attachments/assets/ea080896-2657-44f4-a49e-be657edee64e" />
+
+*Source: https://en.wikipedia.org/wiki/Golden_Gate_Cloning*
